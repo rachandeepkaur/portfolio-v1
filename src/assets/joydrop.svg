@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <clipPath id="squircle">
+      <rect width="1024" height="1024" rx="229" ry="229"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#squircle)">
+
+    <!-- Background: Fade #EAE4DA -->
+    <rect width="1024" height="1024" fill="#EAE4DA"/>
+
+    <!-- Bowl: Ink #1C1612 -->
+    <path
+      d="M140.8,486.4 Q512,588.8 883.2,486.4 C883.2,960 140.8,960 140.8,486.4 Z"
+      fill="#1C1612"/>
+
+    <!-- Stem -->
+    <line
+      x1="512" y1="550.4"
+      x2="512" y2="230.4"
+      stroke="#1C1612"
+      stroke-width="32"
+      stroke-linecap="round"/>
+
+    <!-- Hook -->
+    <path
+      d="M512,230.4 Q512,166.4 435.2,166.4"
+      stroke="#1C1612"
+      stroke-width="32"
+      fill="none"
+      stroke-linecap="round"/>
+
+    <!-- Volt dot: #7B2FFF -->
+    <circle cx="742.4" cy="281.6" r="89.6" fill="#7B2FFF"/>
+
+  </g>
+
+</svg>
